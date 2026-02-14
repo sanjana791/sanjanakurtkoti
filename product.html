@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Store</title>
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Aurevia</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="product.html"class="active">products</a>
+                <a href="about.html">about</a>
+                <a href="contact.html">contact</a>
+            </div>
+        </nav>
+    </header>  
+<section class="products">
+    <div class="products-container">
+        <div class="product-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGAcOn6etTb1789KD_6fAC444rgIo84bgCEg&s" alt="error">
+            <h3>Men T-shirt</h3>
+            <p class="price">₹799</p>
+            <button onclick="addtocart('T-shirt',799,'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGAcOn6etTb1789KD_6fAC444rgIo84bgCEg&s')">Add to cart</button>
+        </div>
+<div class="product-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDAArRQJRibybk9659njCmlyn5erHvLj0fVw&s" alt="error">
+<h3>Women dress</h3>
+<p class="price">₹2999</p>
+<button onclick="addtocart('Women dress',2999,'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDAArRQJRibybk9659njCmlyn5erHvLj0fVw&s')">Add to cart</button>
+</div>
+<div class="product-card">
+    <img src="https://www.leafstudios.in/cdn/shop/files/1_a43c5e0b-3a47-497d-acec-b4764259b10e_1024x1024.png?v=1750486829" alt="product">
+    <h3>headphone</h3>
+<p class="price">₹2499</p>
+    <button onclick="addtocart('headphone',2499,'https://www.leafstudios.in/cdn/shop/files/1_a43c5e0b-3a47-497d-acec-b4764259b10e_1024x1024.png?v=1750486829')">Add to cart</button>
+</div>
+<div class="product-card"> 
+    <img src="https://assets.ajio.com/medias/sys_master/root/20240625/kCDJ/667a02521d763220fa15cb00/-473Wx593H-700123670-white-MODEL.jpg"alt="product">
+    <h3>Sports Shoe</h3>
+    <p class="price">₹4000</p>
+    <button onclick="addtocart('Sports Shone',4000,'https://assets.ajio.com/medias/sys_master/root/20240625/kCDJ/667a02521d763220fa15cb00/-473Wx593H-700123670-white-MODEL.jpg')">Add to cart</button>
+</div>
+<div class="product-card">
+   <img src="https://m.media-amazon.com/images/I/61EclBYcocL._AC_UF1000,1000_QL80_.jpg" alt="product"> 
+    <h3>smart Watch</h3>
+<p class="price">₹3500</p>
+<button onclick="addtocart('smart Watch',3500,'https://m.media-amazon.com/images/I/61EclBYcocL._AC_UF1000,1000_QL80_.jpg')">Add to cart</button>
+</div>
+<div class="product-card">
+    <img src="https://images.unsplash.com/photo-1680776785024-5223d7a75ea8?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aXBob25lJTIwMTR8ZW58MHx8MHx8fDA%3D" alt="product">
+    <h3>iphone</h3>
+<p class="price">₹70000</p>
+    <button onclick="addtocart('iphone',70000,'https://images.unsplash.com/photo-1680776785024-5223d7a75ea8?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aXBob25lJTIwMTR8ZW58MHx8MHx8fDA%3D')">Add to cart</button>
+</div>
+<div class="product-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7z67-nc4rrFrbXLHaox32czZpvZ5TEGjGxQ&s" alt="product">
+    <h3>books</h3>
+    <p class="price">₹400</p>
+<button onclick="addtocart('books',400,'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7z67-nc4rrFrbXLHaox32czZpvZ5TEGjGxQ&s')">Add to cart</button>    
+</div>
+<div class="product-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk9JFT1m3LORit0Dxd-QLQW0cDmBNjebt8fA&s" alt="product">
+    <h3>laptop</h3>
+    <p class="price">₹80000</p>
+<button onclick="addtocart('laptop',80000,'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk9JFT1m3LORit0Dxd-QLQW0cDmBNjebt8fA&s')">Add to cart</button>    
+</div>
+<div class="product-card">
+    <img src="https://images.naptol.com/usr/local/csp/staticContent/product_images/horizontal/750x750/Bluetooth-Earpods-With-Protable-Power-Bank-1.jpg" alt="product">
+    <h3>earpods</h3>
+    <p class="price">₹2000</p>
+<button onclick="addtocart('earpods',2000,'https://images.naptol.com/usr/local/csp/staticContent/product_images/horizontal/750x750/Bluetooth-Earpods-With-Protable-Power-Bank-1.jpg')">Add to cart</button>   
+</div>
+<div class="product-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9r7hF9_NumHAg62mb4K23FB1zChbK9mYTmw&s" alt="product">
+    <h3>camera</h3>
+    <p class="price">₹35000</p>
+<button onclick="addtocart('camera',35000,'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9r7hF9_NumHAg62mb4K23FB1zChbK9mYTmw&s')">Add to cart</button>    
+</div>
+</div>
+</section>
+    <footer>
+    <div class="fotter-container">
+        <div>
+            <h3>About Us</h3>
+            <p>We provide best quality product at affordable prices.</p>
+        </div>
+    <p class="copyright">&#169 2026 Online Store.All rights reserved</p>    
+        <h3>Contact</h3>
+        <p>Email:Aurevia@onlinestore.com</p>
+        <p>Phone:+91 6789543256</p>
+        </div> 
+        <p class="copyright">&#169 2026 Online Store.All rights reserved</p>
+   </footer>
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+

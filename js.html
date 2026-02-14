@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>WELCOME TO JAVASCRIPT</h1>
+    <button onclick="reset()">reset color</button>
+    <button onclick="alert('hello!')">Click me</button>
+    <button onclick="changeRandom()">change random color</button>
+    <script>
+        function change(){
+            document.body.style.backgroundColor="red";
+ }
+ function reset(){
+    document.body.style.backgroundColor="black";
+ }
+ function changeRandom(){
+    const color=["red","blue","green","yellow","orange","pink","purple","cyan","magents","lime"];
+    let randomcolor=color[Math.floor(Math.random()*color.length)];
+    document.body.style.backgroundColor=randomcolor;
+ }
+    </script>
+    <div class="container">
+        <script type="module">
+            import{Fireworks} from 'https://esm.run//fireworks-js';
+            let container=document.querySelector('.container');
+            let option ={
+                gravity: 1.4,
+                opacity: 0.4,
+                authoresize: true,
+                acceleration: 1.00,
+            };
+            let fireworks = new Fireworks(container,option);
+            fireworks.start();
+</script>
+    </div>
+
+</body>
+</html>
